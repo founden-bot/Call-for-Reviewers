@@ -292,6 +292,7 @@ We appreciate your contributions!
 - [ccfddl](https://ccfddl.github.io/)
 - [Conference Partner](https://www.myhuiban.com/search?SearchForm%5Bkey%5D=PACIS)
 - [How to be a good reviewer?](https://docs.google.com/presentation/d/1flN6vhWAEELQQ67s7rqqfR_JeQhp2cXwuD80m2qe3_g/mobilepresent?slide=id.p1)
+- [ORCID Peer-Review Verifier for NIW / EB-1A / O-1A (Frontier)](https://frontierresearch.co/check/peer-reviews) - Free tool that resolves ORCID peer-review records to individual journal names (not collapsed publisher names) for documenting the USCIS Judging criterion
 
 ## Star History
 
